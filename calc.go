@@ -111,7 +111,7 @@ func (l Links) Relationship() string {
 			case 'M':
 				relationship += "Nephew"
 			case 'F':
-				relationship += "Neice"
+				relationship += "Niece"
 			default:
 				relationship += "Nibling"
 			}
